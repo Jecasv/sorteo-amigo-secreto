@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+       <div class="container">
+        <h1>🎄 Sorteo Amigo Secreto 🎁</h1>
+        
+        <p class="instructions">
+            Ingresa los nombres de los participantes, uno por línea. 
+            Solo se permiten letras y espacios. Presiona el botón "Realizar Sorteo" 
+            para elegir al azar un amigo secreto.
+        </p>
+        
+        <div class="input-container">
+            <textarea id="namesInput" placeholder="Ejemplo:
+María Pérez
+Juan González
+Ana Rodríguez
+Carlos López"></textarea>
+            <div class="error-message" id="errorMessage"></div>
+        </div>
+        
+        <div class="buttons">
+            <button id="drawButton">Realizar Sorteo</button>
+            <button id="clearButton">Limpiar</button>
+        </div>
+        
+        <div class="result-container" id="resultContainer">
+            <div class="result-title">¡El amigo secreto es:</div>
+            <div id="result"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
